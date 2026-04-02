@@ -1,0 +1,98 @@
+#cnb-notification-bar {
+  background-color: #f0b429;
+  color: #1e1e1e;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  position: relative;
+  z-index: 9999;
+  border-bottom: 2px solid #d49b1a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cnb-container {
+  flex: 1;
+  text-align: center;
+}
+
+.cnb-login-link {
+  background-color: #1e1e1e;
+  color: #f0b429;
+  padding: 6px 14px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-left: 12px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.cnb-login-link:hover {
+  background-color: #333;
+  color: #ffd966;
+}
+
+#cnb-close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #1e1e1e;
+  padding: 0 8px;
+  transition: 0.2s;
+}
+
+#cnb-close-btn:hover {
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #cnb-notification-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cnb-login-link {
+    margin-left: 0;
+    display: inline-block;
+    margin-top: 6px;
+  }
+}
+
+/* Style cho shortcode thống kê khóa học */
+.cnb-course-info-box {
+  background: #f9f9f9;
+  border-left: 5px solid #f0b429;
+  padding: 15px 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.cnb-course-info-box h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #1e1e1e;
+  font-size: 1.2rem;
+}
+
+.cnb-course-info-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.cnb-course-info-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cnb-course-info-list li:last-child {
+  border-bottom: none;
+}
